@@ -13,7 +13,7 @@ from sklearn.svm import SVC
 from sklearn.neighbors import KNeighborsClassifier
 
 # Load dataset
-data = pd.read_csv("dataset/phishing.csv")
+data = pd.read_csv("phishing.csv")
 
 # Feature extraction (list of lists -> ndarray)
 X = data['url'].apply(extract_features).tolist()
@@ -60,4 +60,5 @@ for name, model in models.items():
 
 # Save all models
 with open("models.pkl", "wb") as f:
+
     pickle.dump(trained_models, f)

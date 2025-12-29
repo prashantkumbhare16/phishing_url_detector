@@ -3,7 +3,7 @@
 A simple machine-learning based tool to classify URLs as "phishing" or "legitimate".  
 Includes a small feature extractor, training script that produces models, a CLI predictor and a Streamlit web app with explanations for each decision.
 
-## What it does (layman)
+## What it does
 - Converts a URL into a few measurable properties (length, number of dots, presence of IP, '@', subdomains, HTTPS).
 - Trains several models (Logistic Regression, Decision Tree, Random Forest, SVM, KNN) and ranks them by accuracy.
 - Lets you pick the best model in the web UI, test a URL, and shows why the model flagged it as phishing or legitimate.
@@ -90,4 +90,5 @@ If none of these are present, the URL is more likely to be legitimate. The ML mo
 ## Notes & limitations
 - This is a proof-of-concept based on a small feature set and dataset. It can produce false positives/negatives.
 - Do not rely on this tool as the only protection—use it for triage and education.
+
 
